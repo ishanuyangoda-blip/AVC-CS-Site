@@ -4,22 +4,22 @@ import { Mail } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-pink-brand/10 bg-navy-800/50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <footer className="border-t border-atlantic/10" style={{ background: "rgba(28,44,68,0.04)" }}>
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="md:col-span-2">
             <Image
-              src="/logo.png"
+              src="/logo-eggplant.png"
               alt="AppVentory Channels"
               width={180}
-              height={48}
-              className="h-10 w-auto object-contain mb-4"
+              height={60}
+              className="h-12 w-auto object-contain mb-4"
             />
-            <p className="text-white/60 text-sm leading-relaxed max-w-xs">
+            <p className="text-atlantic/60 text-sm leading-relaxed max-w-xs">
               Your partner success platform. Turn complex tech stack data into clear, actionable insights.
             </p>
-            <div className="mt-4 flex items-center gap-2 text-sm text-white/60">
+            <div className="mt-4 flex items-center gap-2 text-sm text-atlantic/60">
               <Mail className="w-4 h-4 text-pink-brand" />
               <a href="mailto:support@appventory.com" className="hover:text-pink-brand transition-colors">
                 support@appventory.com
@@ -39,20 +39,20 @@ export default function Footer() {
 
           {/* Navigation */}
           <div>
-            <h4 className="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Resources</h4>
+            <h4 className="text-atlantic font-semibold text-sm mb-4 uppercase tracking-wider">Resources</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/" className="text-white/60 hover:text-pink-brand transition-colors">Home</Link></li>
-              <li><Link href="/feature-to-outcome-guide" className="text-white/60 hover:text-pink-brand transition-colors">Feature Guide</Link></li>
-              <li><Link href="/quick-feature-demos" className="text-white/60 hover:text-pink-brand transition-colors">Quick Demos</Link></li>
-              <li><Link href="/sandbox-account-access" className="text-white/60 hover:text-pink-brand transition-colors">Sandbox Access</Link></li>
-              <li><a href="https://support.appventory.com/en-us" target="_blank" className="text-white/60 hover:text-pink-brand transition-colors">Knowledge Base</a></li>
-              <li><a href="https://trust.coachbar.io/" target="_blank" className="text-white/60 hover:text-pink-brand transition-colors">Trust Centre</a></li>
+              <li><Link href="/" className="text-atlantic/60 hover:text-pink-brand transition-colors">Home</Link></li>
+              <li><Link href="/feature-to-outcome-guide" className="text-atlantic/60 hover:text-pink-brand transition-colors">Feature Guide</Link></li>
+              <li><Link href="/quick-feature-demos" className="text-atlantic/60 hover:text-pink-brand transition-colors">Quick Demos</Link></li>
+              <li><Link href="/sandbox-account-access" className="text-atlantic/60 hover:text-pink-brand transition-colors">Sandbox Access</Link></li>
+              <li><a href="https://support.appventory.com/en-us" target="_blank" className="text-atlantic/60 hover:text-pink-brand transition-colors">Knowledge Base</a></li>
+              <li><a href="https://trust.coachbar.io/" target="_blank" className="text-atlantic/60 hover:text-pink-brand transition-colors">Trust Centre</a></li>
             </ul>
           </div>
 
           {/* Features */}
           <div>
-            <h4 className="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Features</h4>
+            <h4 className="text-atlantic font-semibold text-sm mb-4 uppercase tracking-wider">Features</h4>
             <ul className="space-y-2 text-sm">
               {[
                 { label: "Communication", href: "/feature-to-outcome-guide/communication" },
@@ -63,7 +63,7 @@ export default function Footer() {
                 { label: "Integrations", href: "/feature-to-outcome-guide/integrations" },
               ].map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-white/60 hover:text-pink-brand transition-colors">{link.label}</Link>
+                  <Link href={link.href} className="text-atlantic/60 hover:text-pink-brand transition-colors">{link.label}</Link>
                 </li>
               ))}
             </ul>
@@ -71,11 +71,11 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-white/40 text-xs">
+        <div className="pt-8 border-t border-atlantic/8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-atlantic/40 text-xs">
             © {new Date().getFullYear()} AppVentory Channels. All rights reserved.
           </p>
-          <p className="text-white/40 text-xs">
+          <p className="text-atlantic/40 text-xs">
             Need help? Contact{" "}
             <a href="mailto:support@appventory.com" className="text-pink-brand/70 hover:text-pink-brand transition-colors">
               support@appventory.com

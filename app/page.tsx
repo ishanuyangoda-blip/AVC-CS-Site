@@ -282,7 +282,7 @@ export default function HomePage() {
                   {/* CTA row */}
                   <div
                     className="mt-6 pt-5 flex items-center justify-between"
-                    style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}
+                    style={{ borderTop: '1px solid rgba(28,44,68,0.08)' }}
                   >
                     <span
                       className="text-red-light text-sm font-medium flex items-center gap-1.5 opacity-0 group-hover:opacity-100 translate-x-[-6px] group-hover:translate-x-0 transition-all duration-300"
@@ -291,9 +291,9 @@ export default function HomePage() {
                     </span>
                     <div
                       className="w-7 h-7 rounded-full flex items-center justify-center group-hover:opacity-0 transition-opacity duration-300"
-                      style={{ background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.08)' }}
+                      style={{ background: 'rgba(28,44,68,0.06)', border: '1px solid rgba(28,44,68,0.10)' }}
                     >
-                      <ArrowRight className="w-3.5 h-3.5 text-white/30" />
+                      <ArrowRight className="w-3.5 h-3.5 text-atlantic/30" />
                     </div>
                   </div>
                 </div>

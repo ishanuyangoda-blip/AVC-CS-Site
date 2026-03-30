@@ -96,8 +96,8 @@ function DemoCard({ feature, desc, href, i }: { feature: string; desc: string; h
             <Play className="w-5 h-5 text-pink-brand ml-0.5" />
           </div>
           <div className="flex-1">
-            <h3 className="text-white font-bold mb-1 group-hover:text-pink-brand transition-colors">{feature}</h3>
-            <p className="text-white/55 text-sm leading-relaxed">{desc}</p>
+            <h3 className="text-atlantic font-bold mb-1 group-hover:text-pink-brand transition-colors">{feature}</h3>
+            <p className="text-atlantic/55 text-sm leading-relaxed">{desc}</p>
             <div className="mt-3 flex items-center gap-1 text-pink-brand text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity">
               <ExternalLink className="w-3 h-3" />
               <span>Watch on Loom</span>
@@ -116,7 +116,7 @@ function DemoSection({ title, items }: { title: string; items: typeof section1 }
         initial={{ opacity: 0, x: -20 }}
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true }}
-        className="text-2xl font-bold text-white mb-6 flex items-center gap-3"
+        className="text-2xl font-bold text-atlantic mb-6 flex items-center gap-3"
       >
         <span className="w-1 h-6 bg-pink-brand rounded-full" />
         {title}
@@ -136,18 +136,18 @@ export default function QuickFeatureDemos() {
       {/* Hero */}
       <section className="py-20 mesh-bg grid-overlay relative overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-pink-brand/6 rounded-full blur-3xl" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full border border-pink-brand/30 bg-pink-brand/5 text-pink-brand text-xs font-semibold uppercase tracking-wider">
               <Play className="w-3 h-3" />
               Quick Feature Demos
             </div>
-            <h1 className="text-4xl lg:text-5xl font-black text-white mb-4">
+            <h1 className="text-4xl lg:text-5xl font-black text-atlantic mb-4">
               Short focused demos that show{" "}
               <span className="text-pink-brand">how each AppVentory Channels Feature works</span>{" "}
               and when to use it
             </h1>
-            <p className="text-white/60 text-lg max-w-2xl">
+            <p className="text-atlantic/60 text-lg max-w-2xl">
               Watch bite-sized Loom walkthroughs for every major feature. Each demo is designed to get you productive quickly.
             </p>
           </motion.div>
@@ -156,7 +156,7 @@ export default function QuickFeatureDemos() {
 
       {/* Demo Sections */}
       <section className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-5xl mx-auto">
           <DemoSection title="Working With Your Partners" items={section1} />
           <DemoSection title="Partner Activity & Commercial Outcomes" items={section2} />
           <DemoSection title="Your AppVentory Channels Setup" items={section3} />

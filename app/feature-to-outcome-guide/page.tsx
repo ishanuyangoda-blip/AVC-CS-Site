@@ -104,7 +104,7 @@ export default function FeatureGuide() {
       {/* Hero */}
       <section className="py-20 mesh-bg grid-overlay relative overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-pink-brand/6 rounded-full blur-3xl" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -115,12 +115,12 @@ export default function FeatureGuide() {
               <span className="w-1.5 h-1.5 rounded-full bg-pink-brand" />
               Feature Guide
             </div>
-            <h1 className="text-4xl lg:text-5xl font-black text-white mb-6 leading-tight">
+            <h1 className="text-4xl lg:text-5xl font-black text-atlantic mb-6 leading-tight">
               A practical overview of how each{" "}
               <span className="text-pink-brand">AppVentory Channels</span>{" "}
               feature supports the partner lifecycle
             </h1>
-            <p className="text-white/60 text-lg leading-relaxed">
+            <p className="text-atlantic/60 text-lg leading-relaxed">
               What to use, when to use it, and the outcomes it delivers. Explore all 13 feature modules below.
             </p>
           </motion.div>
@@ -129,7 +129,7 @@ export default function FeatureGuide() {
 
       {/* Feature Cards */}
       <section className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {features.map((feature, i) => {
               const Icon = feature.icon;
@@ -148,10 +148,10 @@ export default function FeatureGuide() {
                       </div>
                       <div className="flex-1 min-w-0">
                         <div className="text-pink-brand/50 text-xs font-bold mb-1">{feature.num}</div>
-                        <h3 className="text-white font-bold text-lg mb-2 group-hover:text-pink-brand transition-colors leading-tight">
+                        <h3 className="text-atlantic font-bold text-lg mb-2 group-hover:text-pink-brand transition-colors leading-tight">
                           {feature.title}
                         </h3>
-                        <p className="text-white/55 text-sm leading-relaxed">{feature.desc}</p>
+                        <p className="text-atlantic/55 text-sm leading-relaxed">{feature.desc}</p>
                       </div>
                     </div>
                     <div className="mt-4 flex items-center gap-1 text-pink-brand text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
