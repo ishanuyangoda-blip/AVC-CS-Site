@@ -85,7 +85,7 @@ export default function HomePage() {
     <div className="min-h-screen">
 
       {/* ── Hero ─────────────────────────────────────────────────────── */}
-      <section className="relative pt-40 pb-32 overflow-hidden mesh-bg grid-overlay">
+      <section className="relative pt-32 pb-20 overflow-hidden mesh-bg grid-overlay">
 
         {/* Two clean aurora orbs — intentional, not noisy */}
         <div
@@ -111,21 +111,41 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-6 lg:px-8 relative z-10">
           <div className="text-center">
 
-            {/* Badge — minimal line label */}
+            {/* Top label — AppVentory Channels */}
+            <motion.p
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.4, ease: "easeOut" }}
+              className="text-[11px] font-semibold tracking-[0.20em] uppercase mb-3"
+              style={{ color: 'rgba(28,44,68,0.40)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}
+            >
+              AppVentory Channels
+            </motion.p>
+
+            {/* Badge — premium pill */}
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, ease: "easeOut" }}
-              className="inline-flex items-center gap-3 mb-10"
+              className="inline-flex items-center gap-2.5 mb-8"
+              style={{
+                background: 'linear-gradient(135deg, rgba(85,4,67,0.10) 0%, rgba(196,25,110,0.07) 100%)',
+                border: '1px solid rgba(196,25,110,0.25)',
+                borderRadius: '100px',
+                padding: '6px 16px 6px 10px',
+                boxShadow: '0 0 0 1px rgba(196,25,110,0.06), 0 2px 8px rgba(85,4,67,0.10)',
+              }}
             >
-              <span className="h-px w-8" style={{ background: 'rgba(196,25,110,0.45)' }} />
               <span
-                className="text-[11px] font-semibold tracking-[0.22em] uppercase"
-                style={{ color: 'rgba(196,25,110,0.80)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}
+                className="w-1.5 h-1.5 rounded-full flex-shrink-0"
+                style={{ background: '#C4196E', boxShadow: '0 0 6px rgba(196,25,110,0.70)' }}
+              />
+              <span
+                className="text-[11px] font-semibold tracking-[0.18em] uppercase"
+                style={{ color: 'rgba(196,25,110,0.85)', fontFamily: "'Plus Jakarta Sans', sans-serif" }}
               >
                 Customer Success Centre
               </span>
-              <span className="h-px w-8" style={{ background: 'rgba(196,25,110,0.45)' }} />
             </motion.div>
 
             {/* Headline — Plus Jakarta Sans, large, clean */}
@@ -133,7 +153,7 @@ export default function HomePage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1, duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
-              className="text-5xl sm:text-6xl lg:text-[4.25rem] font-extrabold text-atlantic leading-[1.08] tracking-[-0.03em] mb-7"
+              className="text-5xl sm:text-6xl lg:text-[4.25rem] font-extrabold text-atlantic leading-[1.08] tracking-[-0.03em] mb-5"
             >
               Everything you need to{" "}
               <span className="text-shimmer">master</span>
@@ -146,7 +166,7 @@ export default function HomePage() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.22, duration: 0.6 }}
-              className="text-atlantic/60 text-xl leading-relaxed max-w-xl mx-auto mb-12"
+              className="text-atlantic/60 text-xl leading-relaxed max-w-xl mx-auto mb-8"
               style={{ fontWeight: 400, letterSpacing: '-0.01em' }}
             >
               Guides, demos, and resources that turn features into outcomes — all in one place.
@@ -204,7 +224,7 @@ export default function HomePage() {
       <div className="section-divider mx-auto px-8" />
 
       {/* ── Feature Cards Grid ───────────────────────────────────────── */}
-      <section className="py-28 px-6 lg:px-8">
+      <section className="py-20 px-6 lg:px-8">
         <div className="max-w-5xl mx-auto">
 
           {/* Section header — ClickUp-style bold label + editorial heading */}
@@ -213,7 +233,7 @@ export default function HomePage() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.55 }}
-            className="mb-16"
+            className="mb-12"
           >
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-red-light/70 mb-4">
               Your Success Toolkit
@@ -326,14 +346,14 @@ export default function HomePage() {
       <div className="section-divider mx-auto px-8" />
 
       {/* ── CTA Banner ───────────────────────────────────────────────── */}
-      <section className="py-28 px-6 lg:px-8">
+      <section className="py-20 px-6 lg:px-8">
         <div className="max-w-5xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="glass-card relative overflow-hidden py-20 px-8 lg:px-20 text-center"
+            className="glass-card relative overflow-hidden py-16 px-8 lg:px-20 text-center"
           >
             {/* Subtle background gradient */}
             <div

@@ -122,7 +122,7 @@ export default function ProductMap() {
   const totalCount = FEATURES.length;
 
   return (
-    <section className="py-28 px-6 lg:px-8">
+    <section className="py-20 px-6 lg:px-8">
       <div className="max-w-5xl mx-auto">
 
         {/* ── Header ────────────────────────────────────────────────── */}
@@ -131,7 +131,7 @@ export default function ProductMap() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.55 }}
-          className="mb-14"
+          className="mb-10"
         >
           <p
             className="text-[11px] font-semibold uppercase tracking-[0.2em] mb-4"
