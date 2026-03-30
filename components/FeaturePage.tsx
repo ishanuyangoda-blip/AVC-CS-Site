@@ -42,7 +42,7 @@ export default function FeaturePage({
           >
             <Link
               href="/feature-to-outcome-guide"
-              className="inline-flex items-center gap-2 text-white/50 hover:text-pink-brand text-sm mb-6 transition-colors"
+              className="inline-flex items-center gap-2 text-atlantic/50 hover:text-red-brand text-sm mb-6 transition-colors"
             >
               <ArrowLeft className="w-4 h-4" />
               {backLabel}
@@ -56,8 +56,8 @@ export default function FeaturePage({
                 <div className="inline-flex items-center gap-2 px-3 py-1 mb-3 rounded-full border border-pink-brand/30 bg-pink-brand/5 text-pink-brand text-xs font-semibold uppercase tracking-wider">
                   {badge}
                 </div>
-                <h1 className="text-3xl lg:text-4xl font-black text-white mb-4">{title}</h1>
-                <p className="text-white/65 text-base leading-relaxed max-w-2xl">{intro}</p>
+                <h1 className="text-3xl lg:text-4xl font-black text-atlantic mb-4">{title}</h1>
+                <p className="text-atlantic/60 text-base leading-relaxed max-w-2xl">{intro}</p>
               </div>
             </div>
           </motion.div>
@@ -79,7 +79,7 @@ export default function FeaturePage({
                   transition={{ delay: i * 0.08, duration: 0.5 }}
                   className="glass-card p-6"
                 >
-                  <h2 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
+                  <h2 className="text-xl font-bold text-atlantic mb-4 flex items-center gap-2">
                     <span className="w-1 h-5 bg-pink-brand rounded-full flex-shrink-0" />
                     {section.heading}
                   </h2>
@@ -97,18 +97,18 @@ export default function FeaturePage({
                 transition={{ delay: 0.3, duration: 0.5 }}
                 className="glass-card p-6"
               >
-                <h3 className="text-sm font-bold text-white/70 uppercase tracking-wider mb-4">Feature Demo</h3>
-                <div className="aspect-video bg-navy-700/50 rounded-xl border border-white/5 flex items-center justify-center mb-4">
+                <h3 className="text-sm font-bold text-atlantic/60 uppercase tracking-wider mb-4">Feature Demo</h3>
+                <div className="aspect-video bg-atlantic/8 rounded-xl border border-atlantic/10 flex items-center justify-center mb-4">
                   <div className="text-center">
                     <div className="w-12 h-12 rounded-full bg-pink-brand/20 flex items-center justify-center mx-auto mb-2">
                       <svg className="w-5 h-5 text-pink-brand ml-0.5" fill="currentColor" viewBox="0 0 20 20">
                         <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
                       </svg>
                     </div>
-                    <p className="text-white/40 text-xs">Video demo available</p>
+                    <p className="text-atlantic/45 text-xs">Video demo available</p>
                   </div>
                 </div>
-                <p className="text-white/50 text-xs">Watch the Quick Feature Demos page for full walkthroughs.</p>
+                <p className="text-atlantic/55 text-xs">Watch the Quick Feature Demos page for full walkthroughs.</p>
                 <Link href="/quick-feature-demos" className="mt-3 inline-flex items-center gap-1 text-pink-brand text-sm hover:underline">
                   View Demos <ExternalLink className="w-3 h-3" />
                 </Link>
@@ -122,7 +122,7 @@ export default function FeaturePage({
                   transition={{ delay: 0.4, duration: 0.5 }}
                   className="glass-card p-6"
                 >
-                  <h3 className="text-sm font-bold text-white/70 uppercase tracking-wider mb-4 flex items-center gap-2">
+                  <h3 className="text-sm font-bold text-atlantic/60 uppercase tracking-wider mb-4 flex items-center gap-2">
                     <BookOpen className="w-4 h-4 text-pink-brand" />
                     Further Reading
                   </h3>
@@ -133,7 +133,7 @@ export default function FeaturePage({
                           href={link.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex items-center gap-2 text-sm text-white/60 hover:text-pink-brand transition-colors"
+                          className="flex items-center gap-2 text-sm text-atlantic/55 hover:text-pink-brand transition-colors"
                         >
                           <ExternalLink className="w-3 h-3 flex-shrink-0" />
                           {link.label}
@@ -151,8 +151,8 @@ export default function FeaturePage({
                 transition={{ delay: 0.5, duration: 0.5 }}
                 className="glass-card p-6 border-pink-brand/20"
               >
-                <h3 className="text-white font-bold mb-2">Need Help?</h3>
-                <p className="text-white/55 text-sm mb-4">Contact your Customer Success Manager or reach support.</p>
+                <h3 className="text-atlantic font-bold mb-2">Need Help?</h3>
+                <p className="text-atlantic/55 text-sm mb-4">Contact your Customer Success Manager or reach support.</p>
                 <div className="space-y-2">
                   <a
                     href="https://calendar.app.google/YjV4pfMXeSd2xh5u9"
@@ -164,7 +164,7 @@ export default function FeaturePage({
                   </a>
                   <a
                     href="mailto:support@appventory.com"
-                    className="block w-full text-center px-4 py-2 btn-outline-glow text-white text-sm font-semibold rounded-lg"
+                    className="block w-full text-center px-4 py-2 btn-outline-glow text-atlantic text-sm font-semibold rounded-lg"
                   >
                     Email Support
                   </a>
